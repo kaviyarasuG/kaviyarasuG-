@@ -1,0 +1,24 @@
+.img{
+    margin-top:200px;
+    margin-left:50px;
+    display: inline;
+    display: flex;
+}
+.but{
+    background-color: red;
+    color: white;
+    font-size: larger;
+    height: 40px;
+}
+.line{
+    color: red;
+}
+.se{
+    display: block;
+    margin-top: 400px;
+    margin-left: 100px;
+}
+
+.ho{
+display: flex;
+}
